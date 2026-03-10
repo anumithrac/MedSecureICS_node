@@ -1,0 +1,26 @@
+[
+  {
+    "patientId": "pat1",
+    "name": "Suresh Patil",
+    "doctorId": "doc1",
+    "hospitalId": "hosp1",
+    "status": "active",
+    "dischargeSummary": "Patient admitted for chest pain. Diagnosed with myocardial infarction."
+  },
+  {
+    "patientId": "pat2",
+    "name": "Lakshmi Rao",
+    "doctorId": "doc2",
+    "hospitalId": "hosp1",
+    "status": "recovered",
+    "dischargeSummary": "Recovered from stroke. No deceased keywords."
+  },
+  {
+    "patientId": "pat3",
+    "name": "Manoj Kumar",
+    "doctorId": "doc3",
+    "hospitalId": "hosp2",
+    "status": "deceased",
+    "dischargeSummary": "Patient expired due to cardiac arrest."
+  }
+]

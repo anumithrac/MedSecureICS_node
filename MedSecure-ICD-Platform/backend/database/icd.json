@@ -1,0 +1,26 @@
+[
+  {
+    "code": "I21",
+    "name": "Myocardial Infarction",
+    "description": "Heart attack due to blocked blood flow.",
+    "category": "Cardiology",
+    "keywords": ["myocardial infarction", "heart attack", "chest pain"],
+    "risk": 3
+  },
+  {
+    "code": "I63",
+    "name": "Cerebral Infarction",
+    "description": "Stroke due to blocked blood supply to the brain.",
+    "category": "Neurology",
+    "keywords": ["stroke", "cerebral infarction", "paralysis"],
+    "risk": 2
+  },
+  {
+    "code": "J18",
+    "name": "Pneumonia",
+    "description": "Lung infection causing inflammation.",
+    "category": "Pulmonology",
+    "keywords": ["pneumonia", "lung infection", "cough"],
+    "risk": 1
+  }
+]

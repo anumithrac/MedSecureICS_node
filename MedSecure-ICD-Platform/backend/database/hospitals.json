@@ -1,0 +1,16 @@
+[
+  {
+    "hospitalId": "hosp1",
+    "name": "City General Hospital",
+    "state": "Maharashtra",
+    "username": "citygen",
+    "password": "$2b$10$wQw1Qw1Qw1Qw1Qw1Qw1QwOQw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Q" // bcrypt hash for 'password123'
+  },
+  {
+    "hospitalId": "hosp2",
+    "name": "Remote Care Clinic",
+    "state": "Tamil Nadu",
+    "username": "remotecare",
+    "password": "$2b$10$wQw1Qw1Qw1Qw1Qw1Qw1QwOQw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Q" // bcrypt hash for 'password123'
+  }
+]

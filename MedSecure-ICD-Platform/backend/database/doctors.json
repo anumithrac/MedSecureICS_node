@@ -1,0 +1,26 @@
+[
+  {
+    "doctorId": "doc1",
+    "name": "Dr. Asha Mehta",
+    "specialization": "Cardiology",
+    "hospitalId": "hosp1",
+    "username": "asha",
+    "password": "$2b$10$wQw1Qw1Qw1Qw1Qw1Qw1QwOQw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Q"
+  },
+  {
+    "doctorId": "doc2",
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Neurology",
+    "hospitalId": "hosp1",
+    "username": "ravi",
+    "password": "$2b$10$wQw1Qw1Qw1Qw1Qw1Qw1QwOQw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Q"
+  },
+  {
+    "doctorId": "doc3",
+    "name": "Dr. Priya Singh",
+    "specialization": "Cardiology",
+    "hospitalId": "hosp2",
+    "username": "priya",
+    "password": "$2b$10$wQw1Qw1Qw1Qw1Qw1Qw1QwOQw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Qw1Q"
+  }
+]

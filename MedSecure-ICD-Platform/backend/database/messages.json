@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "doctorId": "doc1",
+    "patientId": "pat1",
+    "sender": "doctor",
+    "text": "How are you feeling today?",
+    "voice": null,
+    "timestamp": "2026-03-10T09:00:00Z"
+  },
+  {
+    "id": "2",
+    "doctorId": "doc1",
+    "patientId": "pat1",
+    "sender": "patient",
+    "text": "Better, thank you.",
+    "voice": null,
+    "timestamp": "2026-03-10T09:01:00Z"
+  }
+]
